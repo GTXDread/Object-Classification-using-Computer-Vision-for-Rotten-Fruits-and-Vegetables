@@ -1,0 +1,2 @@
+URL Deployment: https://huggingface.co/spaces/GTXDread/P2G7_frans_joddy_sutjianto
+URL Dataset: https://www.kaggle.com/datasets/user2036/vetable-dataset-without-duplicacy
